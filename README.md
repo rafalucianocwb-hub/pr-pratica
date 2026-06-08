@@ -10,4 +10,4 @@ Aqui voce pode testar como funciona o processo de:
 - Abrir um Pull Request
 - Fazer merge
 
-Esse projeto serve apenas para fins de aprendizado e nao possui nenhuma funcionalidade real.
+Este projeto serve apenas para fins de aprendizado e nao possui nenhuma funcionalidade real.
